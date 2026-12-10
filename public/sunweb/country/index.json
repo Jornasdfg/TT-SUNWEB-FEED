@@ -1,77 +1,77 @@
 {
-  "last_updated": "2026-12-07T17:00:42.658Z",
+  "last_updated": "2026-12-10T20:53:43.572Z",
   "countries": {
-    "Portugal": {
-      "cap": 700,
-      "total": 159,
-      "under_cap": 133,
-      "file": "sunweb/country/portugal_under_700.json"
-    },
-    "Spanje": {
-      "cap": 600,
-      "total": 646,
-      "under_cap": 375,
-      "file": "sunweb/country/spanje_under_600.json"
+    "Griekenland": {
+      "cap": 650,
+      "total": 792,
+      "under_cap": 585,
+      "file": "sunweb/country/griekenland_under_650.json"
     },
     "Turkije": {
       "cap": 700,
       "total": 404,
-      "under_cap": 336,
+      "under_cap": 338,
       "file": "sunweb/country/turkije_under_700.json"
+    },
+    "Spanje": {
+      "cap": 600,
+      "total": 646,
+      "under_cap": 364,
+      "file": "sunweb/country/spanje_under_600.json"
+    },
+    "Portugal": {
+      "cap": 700,
+      "total": 161,
+      "under_cap": 133,
+      "file": "sunweb/country/portugal_under_700.json"
     },
     "Marokko": {
       "cap": 700,
-      "total": 31,
-      "under_cap": 29,
+      "total": 30,
+      "under_cap": 11,
       "file": "sunweb/country/marokko_under_700.json"
-    },
-    "Griekenland": {
-      "cap": 650,
-      "total": 787,
-      "under_cap": 579,
-      "file": "sunweb/country/griekenland_under_650.json"
-    },
-    "Kroatië": {
-      "cap": 700,
-      "total": 26,
-      "under_cap": 23,
-      "file": "sunweb/country/kroati_under_700.json"
     },
     "Cyprus": {
       "cap": 700,
       "total": 51,
-      "under_cap": 31,
+      "under_cap": 30,
       "file": "sunweb/country/cyprus_under_700.json"
     },
     "Italië": {
       "cap": 700,
-      "total": 27,
-      "under_cap": 19,
+      "total": 29,
+      "under_cap": 20,
       "file": "sunweb/country/itali_under_700.json"
-    },
-    "Kaapverdië": {
-      "cap": 700,
-      "total": 11,
-      "under_cap": 6,
-      "file": "sunweb/country/kaapverdi_under_700.json"
     },
     "Bulgarije": {
       "cap": 700,
       "total": 38,
-      "under_cap": 14,
+      "under_cap": 18,
       "file": "sunweb/country/bulgarije_under_700.json"
+    },
+    "Tunesië": {
+      "cap": 700,
+      "total": 65,
+      "under_cap": 50,
+      "file": "sunweb/country/tunesi_under_700.json"
+    },
+    "Kaapverdië": {
+      "cap": 700,
+      "total": 12,
+      "under_cap": 5,
+      "file": "sunweb/country/kaapverdi_under_700.json"
     },
     "Egypte": {
       "cap": 800,
       "total": 67,
-      "under_cap": 54,
+      "under_cap": 52,
       "file": "sunweb/country/egypte_under_800.json"
     },
-    "Tunesië": {
+    "Kroatië": {
       "cap": 700,
-      "total": 57,
-      "under_cap": 49,
-      "file": "sunweb/country/tunesi_under_700.json"
+      "total": 30,
+      "under_cap": 3,
+      "file": "sunweb/country/kroati_under_700.json"
     }
   }
 }
