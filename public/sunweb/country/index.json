@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-14T22:40:34.110Z",
+  "last_updated": "2026-12-17T11:41:24.148Z",
   "countries": {
     "Griekenland": {
       "cap": 650,
-      "total": 800,
-      "under_cap": 590,
+      "total": 809,
+      "under_cap": 605,
       "file": "sunweb/country/griekenland_under_650.json"
+    },
+    "Spanje": {
+      "cap": 600,
+      "total": 658,
+      "under_cap": 371,
+      "file": "sunweb/country/spanje_under_600.json"
     },
     "Turkije": {
       "cap": 700,
       "total": 404,
-      "under_cap": 340,
+      "under_cap": 336,
       "file": "sunweb/country/turkije_under_700.json"
-    },
-    "Spanje": {
-      "cap": 600,
-      "total": 653,
-      "under_cap": 362,
-      "file": "sunweb/country/spanje_under_600.json"
     },
     "Portugal": {
       "cap": 700,
@@ -28,20 +28,26 @@
     "Italië": {
       "cap": 700,
       "total": 29,
-      "under_cap": 21,
+      "under_cap": 22,
       "file": "sunweb/country/itali_under_700.json"
     },
     "Marokko": {
       "cap": 700,
-      "total": 30,
-      "under_cap": 11,
+      "total": 31,
+      "under_cap": 12,
       "file": "sunweb/country/marokko_under_700.json"
     },
     "Cyprus": {
       "cap": 700,
       "total": 51,
-      "under_cap": 31,
+      "under_cap": 32,
       "file": "sunweb/country/cyprus_under_700.json"
+    },
+    "Kaapverdië": {
+      "cap": 700,
+      "total": 13,
+      "under_cap": 5,
+      "file": "sunweb/country/kaapverdi_under_700.json"
     },
     "Bulgarije": {
       "cap": 700,
@@ -51,26 +57,20 @@
     },
     "Tunesië": {
       "cap": 700,
-      "total": 65,
+      "total": 64,
       "under_cap": 50,
       "file": "sunweb/country/tunesi_under_700.json"
-    },
-    "Kaapverdië": {
-      "cap": 700,
-      "total": 13,
-      "under_cap": 5,
-      "file": "sunweb/country/kaapverdi_under_700.json"
     },
     "Egypte": {
       "cap": 800,
       "total": 68,
-      "under_cap": 53,
+      "under_cap": 54,
       "file": "sunweb/country/egypte_under_800.json"
     },
     "Kroatië": {
       "cap": 700,
       "total": 32,
-      "under_cap": 3,
+      "under_cap": 4,
       "file": "sunweb/country/kroati_under_700.json"
     }
   }
